@@ -14,7 +14,7 @@ If the files seems too complicated, try to read again. It isn't really. But if y
 
 In the unlikely event that I have some time to spare, I may consider adding some templates myself, but the minimum I need is a complete overview of ALL default entity names from the charger integration. I also need an overview of services that are available and which service data they accept. The more structured your information is, the better the chances are that I'll spend time on it. In any case, you or your fellow charger-friends must be the ones to test it, since I have now way doing that.
 
-I hope this didn't come out too harsh, that is really not the intention. I'd love for lot's of charger brands to be added, but I'm not in a position where I can spend too much time on it. Cheers and happy charging! :)
+I hope this didn't come out too harsh, that is really not the intention. I'd love for lot's of charger brands to be added, but I'm not in a position where I can spend too much time on it. Thanks for understanding, cheers and happy charging! :)
 
 PS! Other "brands" than chargers may be considered too if you provide a screenshot of your art!
 
