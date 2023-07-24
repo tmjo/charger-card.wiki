@@ -6,7 +6,7 @@ By selecting a **brand** in the UI-configurator, the idea is that a template in 
 
 Best practice to add a **brand template**:
 * Take a look at the [original template for Easee-charger](https://github.com/tmjo/charger-card/blob/master/src/templates/const_easee.ts). This one I know is working and I'm using it myself.
-* If you understand the content of the Easee-template referenced above, all you need to do is modify the content to fit your charger, rename the file to your charger name and to a pull request to have this implemented. To assist this work, there is (of course) a [template for templates](https://github.com/tmjo/charger-card/blob/master/src/templates/const_template.ts) which you can use to get you started.
+* If you understand the content of the Easee-template referenced above, all you need to do is modify the content to fit your charger, rename the file to your charger name and to a pull request to have this implemented. To assist this work, there is (of course) a [template for templates](https://github.com/tmjo/charger-card/blob/master/src/templates/const_template.ts) which you can use to get you started. There are also some comments in this file which might exaplain what you're looking for.
 * It will take some time and dedication to do it, which is also why it is impossible for me to do it.
 * Even if you, in your final setup, want a lot of super custom data which does not belong to the charger (or whatever device) integration, please do NOT include this in the template. The template is supposed to work for everyone which has the integration installed, so your own customizations stays as yours.
 
@@ -18,3 +18,14 @@ I hope this didn't come out too harsh, that is really not the intention. I'd lov
 
 PS! Other "brands" than chargers may be considered too if you provide a screenshot of your art!
 
+
+
+# CONCEPT #
+
+The [template for templates](https://github.com/tmjo/charger-card/blob/master/src/templates/const_template.ts) is basically code which transforms into YAML. If you compare the code with what appears in your YAML-code, I believ you'll see the correlation.
+* Once a main entity is chosen in UI-config, it will use the main entity and just take away the variable domainbase. This is because most integrations using a naming style like "DEVICENAME_realentityname", so the code will detect DEVICENAME and use that to name all other entities in the card. That's why the `edt.ENTITYPREFIX` is in the code. The rest is basically just naming your entities.
+* For service data it becomes a bit more complicated, but the concept is the same. Choose if the service call is by entity_id or device_id and apply the correct service data as you would do in HA. Hopefully, by looking at the examples, you'll see how to do it. Otherwise, please ask.
+
+
+
+* 
